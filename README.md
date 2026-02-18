@@ -26,9 +26,10 @@ A full-stack incident management application designed to help engineering teams 
 * Node.js installed on your machine.
 
 ### 1. Start the Backend
-The backend runs on port **5000** and handles API requests and database operations.
+The backend runs on port 5000 (default) or the system-defined port and handles API requests and database operations.
 
 ```bash
 cd backend
 npm install
+
 node server.js
